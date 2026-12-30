@@ -18,9 +18,11 @@ My portfolio is [a school notebook](https://arundada9000.vercel.app). You can dr
 
 ## On my desk right now
 
+I'm co-founder of both of these.
+
 **[Grooma](https://groomabooking.online)** is booking software for barbers in Nepal. Pick a chair, pick a time, no account needed. It speaks English and Nepali and knows what Bikram Sambat is. Try to double-book it. Postgres will say no.
 
-**[YourSarathi](https://yoursarathi.app)** is Loksewa prep, one app per exam, built with [Bibek](https://github.com/bibek-bhusal03). [License Sarathi](https://license.yoursarathi.app) is live. Nasu, Kharidar, Adhikrit, Operator and Banking are on the way.
+**[YourSarathi](https://yoursarathi.app)** (Loksewa Sarathi) is Loksewa prep, one app per exam, built with [Bibek](https://github.com/bibek-bhusal03). [License Sarathi](https://license.yoursarathi.app) is live. Nasu, Kharidar, Adhikrit, Operator and Banking are on the way.
 
 ## Exercises
 
@@ -39,12 +41,13 @@ My portfolio is [a school notebook](https://arundada9000.vercel.app). You can dr
 **Q. What is quicksort actually doing?**<br>
 [EasySorting](https://github.com/arundada9000/Sorting). I wanted to see the algorithms, not just write them.
 
-[All the exercises](https://arundada9000.vercel.app/work), oldest mistakes included.
+[All the exercises](https://arundada9000.vercel.app/work), oldest mistakes included. For the ones I can't open-source, there are [screenshots](https://github.com/arundada9000/exercises).
 
 ## Report card
 
 | | |
 | --- | --- |
+| 2026 to now | Co-founder, Grooma and YourSarathi |
 | Oct 2025 to Nov 2026 | CTO, Sajilo Digital |
 | 2024 to Dec 2026 | Tech Lead, then Vice Secretary, Code for Change Rupandehi |
 | 2021 to Apr 2026 | BSc CSIT, Bhairahawa Multiple Campus. Mostly C, some panic about pointers |
