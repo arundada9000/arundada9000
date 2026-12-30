@@ -1,8 +1,18 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f0c29,50:302b63,100:24243e&text=Arun%20Neupane&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Arun Neupane" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=7AA2F7&center=true&vCenter=true&width=620&lines=I+like+to+code+till+I+don%27t+like+to+code.;It+never+happens.;Commits+after+midnight.;Offline+is+a+feature." alt="I like to code till I don't like to code. It never happens." />
+
+<img src="https://komarev.com/ghpvc/?username=arundada9000&label=Profile%20views&color=6d28d9&style=for-the-badge" alt="Profile view counter" />
+
+</div>
+
 # Dear GitHub,
 
-I'm Arun. I grew up in Butwal, live in Kirtipur, Kathmandu now, and opened my first HTML course in 2023. By 2025, Nepal Police were using my case system.
+<img align="right" src="https://media1.giphy.com/media/c2lbMLWfL1mQ8/giphy.gif" width="180" alt="Goku powering up" />
 
-I like to code till I don't like to code. It never happens.
+I'm Arun. I grew up in Butwal, live in Kirtipur, Kathmandu now, and opened my first HTML course in 2023. By 2025, Nepal Police were using my case system.
 
 My portfolio is [a school notebook](https://arundada9000.vercel.app). You can draw on it.
 
@@ -21,10 +31,10 @@ My portfolio is [a school notebook](https://arundada9000.vercel.app). You can dr
 [Nagrik Sahayata Pradali](https://arundada9000.vercel.app/work/nagrik-sahayata-pradali), for Area Police Office Butwal. The code is private, for obvious reasons.
 
 **Q. Why is room hunting still a Facebook scroll?**<br>
-[Roomeo](https://github.com/arundada9000/roomeo). Rooms on a map you can actually search.
+[Roomeo](https://arundada9000.vercel.app/work/roomeo). Rooms on a map you can actually search.
 
 **Q. Will this business idea lose money?**<br>
-[MakeSense](https://github.com/arundada9000/makesense). Find out before you quit your job.
+[MakeSense](https://makesensebusiness.vercel.app). Find out before you quit your job.
 
 **Q. What is quicksort actually doing?**<br>
 [EasySorting](https://github.com/arundada9000/Sorting). I wanted to see the algorithms, not just write them.
@@ -41,6 +51,19 @@ My portfolio is [a school notebook](https://arundada9000.vercel.app). You can dr
 | Won | InnovateX, CodeOlympiad 2080, Girls in ICT |
 
 Mostly React, Next.js, TypeScript and Postgres these days.
+
+## Proof of work
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=arundada9000&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=arundada9000&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution activity graph" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=arundada9000&theme=tokyonight&utcOffset=5.75" width="48%" alt="Commits by hour of the day" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=arundada9000&theme=tokyonight" width="48%" alt="Top languages by repo" />
+
+</div>
 
 ## Rules I keep
 
