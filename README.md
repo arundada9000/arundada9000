@@ -12,7 +12,7 @@
 
 <img align="right" src="https://media4.giphy.com/media/eJ1U3jkPwvnGTcTiRz/giphy.gif" width="150" alt="Goku powering up" />
 
-I'm Arun. I grew up in Butwal, live in Kirtipur, Kathmandu now, and opened my first HTML course in 2023. By 2025, Nepal Police were using my case system.
+I'm Arun. I grew up in Butwal, live in Kirtipur, Kathmandu now, and opened my first HTML course in 2023. By 2026, I had built a case system for Nepal Police.
 
 My portfolio is [a school notebook](https://arundada9000.vercel.app). You can draw on it.
 
