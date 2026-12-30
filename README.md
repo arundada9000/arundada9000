@@ -2,7 +2,7 @@
 
 **Full-stack developer from Nepal, working mainly with React, Next.js and TypeScript.**
 
-[Portfolio](https://arunneupane.vercel.app) · [LinkedIn](https://www.linkedin.com/in/arundada9000/) · [YouTube](https://www.youtube.com/@arundada9000) · [Email](mailto:arunneupane0000@gmail.com)
+[Portfolio](https://arundada9000.vercel.app) · [LinkedIn](https://www.linkedin.com/in/arundada9000/) · [YouTube](https://www.youtube.com/@arundada9000) · [Email](mailto:arunneupane0000@gmail.com)
 
 I'm building two products for Nepal: **Grooma**, booking software for barbershops, and **YourSarathi**, exam preparation for Loksewa candidates. I work across the whole product, from interface to database to deployment.
 
@@ -46,7 +46,7 @@ The source for these projects is private.
 
 | Project | What it does | Live |
 | --- | --- | --- |
-| [Roomeo](https://github.com/arundada9000/roomeo) | Map-first search for nearby rooms and flats | [Open](https://roomeo.vercel.app) |
+| [Roomeo](https://github.com/arundada9000/roomeo) | Map-first search for nearby rooms and flats | [Case study](https://arundada9000.vercel.app/work/roomeo) |
 | [Sajilo Sahayata](https://github.com/arundada9000/Sajilo-Sahayata) | Real-time disaster reporting and coordination. BMC InnovateX winner | [Open](https://sajilo-sahayata.onrender.com) |
 | [MakeSense](https://github.com/arundada9000/makesense) | Business model simulator and finance calculators that run on your device | [Open](https://makesensebusiness.vercel.app) |
 | [SajiloCloud](https://github.com/arundada9000/python-home-server) | Self-hosted file manager for a local network, built with Python | |
