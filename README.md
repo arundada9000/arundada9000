@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f0c29,50:302b63,100:24243e&text=Arun%20Neupane&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Arun Neupane" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=7AA2F7&center=true&vCenter=true&width=620&lines=I+like+to+code+till+I+don%27t+like+to+code.;It+never+happens.;Commits+after+midnight.;Offline+is+a+feature." alt="I like to code till I don't like to code. It never happens." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=7AA2F7&center=true&vCenter=true&width=620&lines=I+like+to+code+till+I+don%27t+like+to+code.;It+never+happens.;Ship+it%2C+then+polish+it.;Offline+is+a+feature." alt="I like to code till I don't like to code. It never happens." />
 
 <img src="https://komarev.com/ghpvc/?username=arundada9000&label=Profile%20views&color=6d28d9&style=for-the-badge" alt="Profile view counter" />
 
@@ -10,7 +10,7 @@
 
 # Dear GitHub,
 
-<img align="right" src="https://media1.giphy.com/media/c2lbMLWfL1mQ8/giphy.gif" width="180" alt="Goku powering up" />
+<img align="right" src="https://media4.giphy.com/media/eJ1U3jkPwvnGTcTiRz/giphy.gif" width="150" alt="Goku powering up" />
 
 I'm Arun. I grew up in Butwal, live in Kirtipur, Kathmandu now, and opened my first HTML course in 2023. By 2025, Nepal Police were using my case system.
 
@@ -79,6 +79,8 @@ Open to work, freelancing and collaboration, remote or relocation. Tell me what 
 [arunneupane0000@gmail.com](mailto:arunneupane0000@gmail.com)
 
 I'm arundada9000 everywhere: [LinkedIn](https://www.linkedin.com/in/arundada9000/) · [X](https://x.com/arundada9000) · [YouTube](https://www.youtube.com/@arundada9000) · [Instagram](https://www.instagram.com/arundada9000/) · [TikTok](https://www.tiktok.com/@arundada9000) · [Facebook](https://www.facebook.com/arundada9000/)
+
+<img align="right" src="https://media1.giphy.com/media/c2lbMLWfL1mQ8/giphy.gif" width="180" alt="Eren Yeager grinning" />
 
 > "A small axe can cut down a big tree, if you keep chopping."<br>
 > That's not an anime quote. But it should be.
