@@ -81,7 +81,7 @@ Open to work, freelancing and collaboration, remote or relocation. Tell me what 
 
 [arunneupane0000@gmail.com](mailto:arunneupane0000@gmail.com)
 
-I'm arundada9000 everywhere: [LinkedIn](https://www.linkedin.com/in/arundada9000/) · [X](https://x.com/arundada9000) · [YouTube](https://www.youtube.com/@arundada9000) · [Instagram](https://www.instagram.com/arundada9000/) · [TikTok](https://www.tiktok.com/@arundada9000) · [Facebook](https://www.facebook.com/arundada9000/)
+I'm arundada9000 almost everywhere: [LinkedIn](https://www.linkedin.com/in/arundada9000/) · [X](https://x.com/arundada9000) · [YouTube](https://www.youtube.com/@arundada9000) ([builds](https://www.youtube.com/@arunneupane4066)) · [Instagram](https://www.instagram.com/arundada9000/) ([code](https://www.instagram.com/arundadacodes/)) · [TikTok](https://www.tiktok.com/@arundada9000) · [Facebook](https://www.facebook.com/arundada9000/)
 
 <img align="right" src="https://media1.giphy.com/media/c2lbMLWfL1mQ8/giphy.gif" width="180" alt="Eren Yeager grinning" />
 
