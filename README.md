@@ -1,68 +1,61 @@
-# Arun Neupane
+# Dear GitHub,
 
-**Full-stack developer from Nepal, working mainly with React, Next.js and TypeScript.**
+I'm Arun. I grew up in Butwal, live in Kirtipur, Kathmandu now, and opened my first HTML course in 2023. By 2025, Nepal Police were using my case system.
 
-[Portfolio](https://arundada9000.vercel.app) · [LinkedIn](https://www.linkedin.com/in/arundada9000/) · [YouTube](https://www.youtube.com/@arundada9000) · [Email](mailto:arunneupane0000@gmail.com)
+I like to code till I don't like to code. It never happens.
 
-I'm building two products for Nepal: **Grooma**, booking software for barbershops, and **YourSarathi**, exam preparation for Loksewa candidates. I work across the whole product, from interface to database to deployment.
+My portfolio is [a school notebook](https://arundada9000.vercel.app). You can draw on it.
 
-I started with C and C++, and I still enjoy data structures, algorithms and working out why things work.
+## On my desk right now
 
-**Open to full-time roles and freelance projects.**
+**[Grooma](https://groomabooking.online)** is booking software for barbers in Nepal. Pick a chair, pick a time, no account needed. It speaks English and Nepali and knows what Bikram Sambat is. Try to double-book it. Postgres will say no.
 
-## What I'm building
+**[YourSarathi](https://yoursarathi.app)** is Loksewa prep, one app per exam, built with [Bibek](https://github.com/bibek-bhusal03). [License Sarathi](https://license.yoursarathi.app) is live. Nasu, Kharidar, Adhikrit, Operator and Banking are on the way.
 
-### [Grooma](https://groomabooking.online)
+## Exercises
 
-Booking and shop management for barbershops. Customers book from their phone without an account, and owners run the day from one dashboard. Each shop gets its own page at `groomabooking.com/shop-name`.
+**Q. How do you report a disaster when the network is gone?**<br>
+[Sajilo Sahayata](https://github.com/arundada9000/Sajilo-Sahayata). Reports wait offline and sync when the signal comes back. No data at all? It sends an SMS. Won InnovateX.
 
-- Availability is calculated on the server, and the database itself blocks double bookings
-- One deployment serves many shops, each with its own site, theme and data
-- English and Nepali throughout, with Bikram Sambat dates
-- Installable apps with offline pages and push notifications
+**Q. What should a police office use instead of paper?**<br>
+[Nagrik Sahayata Pradali](https://arundada9000.vercel.app/work/nagrik-sahayata-pradali), for Area Police Office Butwal. The code is private, for obvious reasons.
 
-Next.js, TypeScript, PostgreSQL, Drizzle, Tailwind CSS
+**Q. Why is room hunting still a Facebook scroll?**<br>
+[Roomeo](https://github.com/arundada9000/roomeo). Rooms on a map you can actually search.
 
-### [YourSarathi](https://yoursarathi.app)
+**Q. Will this business idea lose money?**<br>
+[MakeSense](https://github.com/arundada9000/makesense). Find out before you quit your job.
 
-A family of exam preparation apps for Nepal's public service, teaching licence and banking exams. Each exam gets its own app. Built with [Bibek Bhusal](https://github.com/bibek-bhusal03).
+**Q. What is quicksort actually doing?**<br>
+[EasySorting](https://github.com/arundada9000/Sorting). I wanted to see the algorithms, not just write them.
 
-- **Live:** [License Sarathi](https://license.yoursarathi.app), for the secondary teaching licence exam. It has timed mock exams, a review deck of your mistakes and offline use
-- **Coming soon:** Nasu, Kharidar, Adhikrit, Operator and Banking Sarathi
+[All the exercises](https://arundada9000.vercel.app/work), oldest mistakes included.
 
-Next.js, TypeScript, PostgreSQL, Drizzle, Tailwind CSS
+## Report card
 
-## Client and organization work
+| | |
+| --- | --- |
+| Oct 2025 to Nov 2026 | CTO, Sajilo Digital |
+| 2024 to Dec 2026 | Tech Lead, then Vice Secretary, Code for Change Rupandehi |
+| 2021 to Apr 2026 | BSc CSIT, Bhairahawa Multiple Campus. Mostly C, some panic about pointers |
+| Won | InnovateX, CodeOlympiad 2080, Girls in ICT |
 
-The source for these projects is private.
+Mostly React, Next.js, TypeScript and Postgres these days.
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [Code for Change Nepal](https://codeforchangenepal.com) | Community platform with passkey sign-in, role-based permissions, QR-verified certificates and eSewa payments | React, TypeScript, Express, MongoDB |
-| Nagrik Sahayata Pradali | Internal case management system for the Area Police Office, Butwal, deployed on-premise | Next.js, TypeScript, PostgreSQL, Prisma, Docker |
-| [Sajilo Digital](https://sajilodigital.com.np) | Company website with scroll-driven animation, terminal navigation and client-side search | Next.js, TypeScript, Tailwind CSS, GSAP |
+## Rules I keep
 
-## Selected public projects
+1. Ship it, then polish it.
+2. Offline is a feature.
+3. Teach what you just learned.
+4. Local problems first.
 
-| Project | What it does | Live |
-| --- | --- | --- |
-| [Roomeo](https://github.com/arundada9000/roomeo) | Map-first search for nearby rooms and flats | [Case study](https://arundada9000.vercel.app/work/roomeo) |
-| [Sajilo Sahayata](https://github.com/arundada9000/Sajilo-Sahayata) | Real-time disaster reporting and coordination. BMC InnovateX winner | [Open](https://sajilo-sahayata.onrender.com) |
-| [MakeSense](https://github.com/arundada9000/makesense) | Business model simulator and finance calculators that run on your device | [Open](https://makesensebusiness.vercel.app) |
-| [SajiloCloud](https://github.com/arundada9000/python-home-server) | Self-hosted file manager for a local network, built with Python | |
-| [EasySorting](https://github.com/arundada9000/Sorting) | Interactive sorting visualizer with code in five languages | [Open](https://easysorting.netlify.app) |
-| [SweeperMine](https://github.com/arundada9000/minesweeper) | Offline-first Minesweeper with solver-backed hints | [Open](https://easyminesweeper.vercel.app) |
+## Write to me
 
-## Tools
+Open to work, freelancing and collaboration, remote or relocation. Tell me what is broken, slow, or still on paper. I read every note, usually after midnight.
 
-- **Frontend:** React, Next.js, TypeScript, Tailwind CSS, Framer Motion, GSAP
-- **Backend:** Node.js, Express, PostgreSQL, Drizzle, Prisma, MongoDB
-- **Deployment:** Docker, Linux, Vercel, Netlify
-- **Also:** C, C++, Python, Java
+[arunneupane0000@gmail.com](mailto:arunneupane0000@gmail.com)
 
-## Background
+I'm arundada9000 everywhere: [LinkedIn](https://www.linkedin.com/in/arundada9000/) · [X](https://x.com/arundada9000) · [YouTube](https://www.youtube.com/@arundada9000) · [Instagram](https://www.instagram.com/arundada9000/) · [TikTok](https://www.tiktok.com/@arundada9000) · [Facebook](https://www.facebook.com/arundada9000/)
 
-- **CTO**, Sajilo Digital Pvt. Ltd. (Oct 2025 to Nov 2026)
-- **Vice Secretary**, Code for Change Rupandehi (2025 to Dec 2026)
-- **BSc CSIT**, Bhairahawa Multiple Campus (graduated April 2026)
-- **Winner**, CodeOlympiad 2080 and Girls in ICT Coding Competition
+> "A small axe can cut down a big tree, if you keep chopping."<br>
+> That's not an anime quote. But it should be.
