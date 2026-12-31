@@ -38,10 +38,13 @@ I'm co-founder of both of these.
 **Q. Will this business idea lose money?**<br>
 [MakeSense](https://makesensebusiness.vercel.app). Find out before you quit your job.
 
+**Q. Where does `../../` actually go?**<br>
+[PathPilot](https://learn-folder-structure.vercel.app). Type a file path and a paper plane flies it. Into the wrong folder, usually.
+
 **Q. What is quicksort actually doing?**<br>
 [EasySorting](https://github.com/arundada9000/Sorting). I wanted to see the algorithms, not just write them.
 
-[All the exercises](https://arundada9000.vercel.app/work), oldest mistakes included. For the ones I can't open-source, there are [screenshots](https://github.com/arundada9000/exercises).
+[All the exercises](https://arundada9000.vercel.app/work), oldest mistakes included. For the ones I can't open-source, there are [screenshots](https://github.com/arundada9000/exercises). The games and small tools live in [tiffin-break](https://github.com/arundada9000/tiffin-break).
 
 ## Report card
 
