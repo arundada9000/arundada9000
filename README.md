@@ -42,7 +42,7 @@ I'm co-founder of both of these.
 [PathPilot](https://learn-folder-structure.vercel.app). Type a file path and a paper plane flies it. Into the wrong folder, usually.
 
 **Q. How do you send a file to the next room?**<br>
-[SajiloCloud](https://github.com/arundada9000/python-home-server). Peg it on a washing line. Your Wi-Fi does the rest, and the internet never hears about it.
+[SajiloCloud](https://arundada9000.github.io/python-home-server/). Peg it on a washing line. Your Wi-Fi does the rest, and the internet never hears about it.
 
 **Q. What is quicksort actually doing?**<br>
 [EasySorting](https://github.com/arundada9000/Sorting). I wanted to see the algorithms, not just write them.
